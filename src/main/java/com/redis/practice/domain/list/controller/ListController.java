@@ -1,4 +1,4 @@
-package com.redis.practice.domain.list.contoller;
+package com.redis.practice.domain.list.controller;
 
 import com.redis.practice.domain.list.model.ListModel;
 import com.redis.practice.domain.list.model.request.ListRequest;
